@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Track Issue Status</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; }
+        .box {
+            width: 400px;
+            margin: 60px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        input, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
+        }
+        button {
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Track Community Issue</h2>
+
+    <input type="number" id="trackId" placeholder="Enter Tracking ID">
+    <button onclick="trackIssue()">Check Status</button>
+
+    <p id="output"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

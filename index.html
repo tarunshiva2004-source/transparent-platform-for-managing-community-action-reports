@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html>
+<head>
+    <title>Community Action Reports</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; }
+        .box {
+            width: 400px;
+            margin: 50px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        input, textarea, button {
+            width: 100%;
+            margin-top: 10px;
+            padding: 8px;
+        }
+        button {
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover { background: darkgreen; }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Report Community Issue</h2>
+    
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="text" id="issue" placeholder="Issue Title">
+    <textarea id="desc" placeholder="Issue Description"></textarea>
+    
+    <button onclick="submitReport()">Submit Report</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>
